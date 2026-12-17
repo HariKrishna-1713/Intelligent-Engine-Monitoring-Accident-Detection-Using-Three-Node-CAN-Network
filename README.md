@@ -202,6 +202,62 @@ Photos of the Node 3 LCD on the board, in the same order as the demo above.
 | `LCD.c`, `LCD.h`, `LCD_Defines.h` | LCD driver |
 | `delay.c`, `delay.h`, `types.h` | Delays and type definitions |
 
+</details>
+
+---
+
+```
+Intelligent-Engine_Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/
+│
+├── Node1
+|    ├── CAN_Defines.h
+|    ├── CAN.h
+|    ├── CAN.c
+|    ├── types.h
+|    ├── delay.h
+|    ├── delay.c
+|    ├── ADC_Defines.h
+|    ├── ADC.h
+|    ├── ADC.c
+|    ├── DS18B20.h
+|    ├── DS18B20.c
+│    └── Node1_Tx.c
+│
+├── Node2
+|    ├── CAN_Defines.h
+|    ├── CAN.h
+|    ├── CAN.c
+|    ├── types.h
+|    ├── delay.h
+|    ├── delay.c
+|    ├── MMA7600.h
+|    ├── MMA7600.c
+│    └── Node2_Tx.c
+│
+├── Node3
+|    ├── CAN_Defines.h
+|    ├── CAN.h
+|    ├── CAN.c
+|    ├── types.h
+|    ├── delay.h
+|    ├── delay.c
+|    ├── LCD_Defines.h
+|    ├── LCD.h
+|    ├── LCD.c
+│    └── Node3_Rx.c
+│
+├── Project_Images/
+│   ├── Block_Diagram
+│   └── Animated_Output_Images
+|
+```
+
+> Keep this section synchronized with the actual repository — do not create directories only to match this example.
+
+</details>
+
+---
+
 ## How to Run
 
 ### 1. Requirements
