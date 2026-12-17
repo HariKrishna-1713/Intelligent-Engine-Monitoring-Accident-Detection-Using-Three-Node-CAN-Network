@@ -154,7 +154,7 @@ LCD line 2 shows one message, chosen in this order:
 | P1.29 | Node 1 or Node 2 offline |
 | P1.30 | Node 1 and Node 2 offline |
 
-![LED functions](https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/LED_Indication_Block.png)
+![LED functions](https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/LED_Information.png)
 
 ### Real Hardware Output
 Photos of the Node 3 LCD on the board, in the same order as the demo above.
