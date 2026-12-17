@@ -19,7 +19,7 @@ A three-node CAN network built on **LPC2129 (ARM7)** microcontrollers in Embedde
 
 ## System Block Diagram
 
-![System block diagram](images/block_diagram.png)
+![System block diagram](https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/System_Block_Diagram.png)
 
 ## Features
 - Engine temperature measurement with a DS18B20 (1-Wire, 10-bit, CRC checked)
@@ -154,40 +154,37 @@ LCD line 2 shows one message, chosen in this order:
 | P1.29 | Node 1 or Node 2 offline |
 | P1.30 | Node 1 and Node 2 offline |
 
-![LED functions](images/led_functions.gif)
-
-## Output Demo
-The animation below is a simulation of the Node 3 LCD and LEDs, drawn from the LCD output of the hardware.
-
-![Dashboard demo](images/dashboard_demo.gif)
-
-### Output Screens
-One animation for each output of the dashboard.
-
-| Normal Operation | Low Fuel |
-|---|---|
-| <img src="images/output_1_normal.gif" width="380" alt="Normal Operation"> | <img src="images/output_2_low_fuel.gif" width="380" alt="Low Fuel"> |
-
-| Engine Overheat | Overheat + Low Fuel |
-|---|---|
-| <img src="images/output_3_overheat.gif" width="380" alt="Engine Overheat"> | <img src="images/output_4_overheat_low_fuel.gif" width="380" alt="Overheat + Low Fuel"> |
-
-| Movement Warning | Accident Alert |
-|---|---|
-| <img src="images/output_5_movement.gif" width="380" alt="Movement Warning"> | <img src="images/output_6_accident.gif" width="380" alt="Accident Alert"> |
-
-| Node 1 Offline | Node 2 Offline |
-|---|---|
-| <img src="images/output_7_node1_offline.gif" width="380" alt="Node 1 Offline"> | <img src="images/output_8_node2_offline.gif" width="380" alt="Node 2 Offline"> |
-
-| Node 1 & 2 Offline |
-|---|
-| <img src="images/output_9_both_offline.gif" width="380" alt="Node 1 & 2 Offline"> |
+![LED functions](https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/LED_Indication_Block.png)
 
 ### Real Hardware Output
 Photos of the Node 3 LCD on the board, in the same order as the demo above.
 
-![Real hardware output](images/hardware_output.gif)
+| Normal Operation | Low Fuel |
+|---|---|
+| <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Normal_Operation.png" width="380" alt="Normal Operation"> | <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Low_Fuel.png" width="380" alt="Low Fuel"> |
+
+| Engine Overheat | Overheat + Low Fuel |
+|---|---|
+| <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Engine_OverHeat.png" width="380" alt="Engine Overheat"> | <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Hot%2BLow_Fuel.png" width="380" alt="Overheat + Low Fuel"> |
+
+| Movement Warning | Accident Alert |
+|---|---|
+| <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Movement_Warning.png" width="380" alt="Movement Warning"> | <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Accident_Warning.png" width="380" alt="Accident Alert"> |
+
+| Node 1 Offline | Node 2 Offline |
+|---|---|
+| <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Node1.png" width="380" alt="Node 1 Offline"> | <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Node2.png" width="380" alt="Node 2 Offline"> |
+
+| Node 1 & 2 Offline |
+|---|
+| <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/Node1%262.png" width="380" alt="Node 1 & 2 Offline"> |
+
+### Output Screens
+One animation for each output of the dashboard.
+
+| LED_ANIMATION |
+|---|
+| <img src="https://github.com/HariKrishna-1713/Intelligent-Engine-Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/blob/main/Project_Images/LED_Animation.gif" alt="LED FUNCTIONS"> |
 
 ## Project Structure
 | Files | Purpose |
@@ -249,10 +246,7 @@ Intelligent-Engine_Monitoring-Accident-Detection-Using-Three-Node-CAN-Network/
 ├── Project_Images/
 │   ├── Block_Diagram
 │   └── Animated_Output_Images
-|
 ```
-
-> Keep this section synchronized with the actual repository — do not create directories only to match this example.
 
 </details>
 
